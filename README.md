@@ -26,4 +26,6 @@ Python 3.10+; JSON file or - stdin, Decimal values returned as strings. Invalid 
 python -m unittest -v
 ```
 
+Fixtures are synthetic. No network calls or order placement; not investment, legal or tax advice.
+
 [MIT License](LICENSE).
