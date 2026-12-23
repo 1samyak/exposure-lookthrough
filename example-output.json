@@ -1,0 +1,72 @@
+{
+  "coverage": "0.8250",
+  "known_exposure": {
+    "ABC": "0.4750",
+    "XYZ": "0.3500"
+  },
+  "paths": [
+    {
+      "known_leaf": true,
+      "path": [
+        "F1",
+        "ABC"
+      ],
+      "weight": "0.30"
+    },
+    {
+      "known_leaf": true,
+      "path": [
+        "F1",
+        "F2",
+        "ABC"
+      ],
+      "weight": "0.0750"
+    },
+    {
+      "known_leaf": true,
+      "path": [
+        "F1",
+        "F2",
+        "XYZ"
+      ],
+      "weight": "0.1500"
+    },
+    {
+      "known_leaf": false,
+      "path": [
+        "F1",
+        "F2",
+        "undisclosed"
+      ],
+      "weight": "0.0750"
+    },
+    {
+      "known_leaf": true,
+      "path": [
+        "F2",
+        "ABC"
+      ],
+      "weight": "0.100"
+    },
+    {
+      "known_leaf": true,
+      "path": [
+        "F2",
+        "XYZ"
+      ],
+      "weight": "0.200"
+    },
+    {
+      "known_leaf": false,
+      "path": [
+        "F2",
+        "undisclosed"
+      ],
+      "weight": "0.100"
+    }
+  ],
+  "unresolved_exposure": {
+    "undisclosed": "0.1750"
+  },
+  "unresolved_weight": "0.1750"
+}
